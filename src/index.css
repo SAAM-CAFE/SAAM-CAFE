@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, Cambria, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-espresso-950: #160E09;
+  --color-espresso-900: #1C120C;
+  --color-espresso-800: #2B1C14;
+  --color-espresso-700: #3E2A1E;
+  --color-espresso-600: #594132;
+
+  --color-cream-50: #FAF5EE;
+  --color-cream-100: #F3EADF;
+  --color-cream-200: #E6D8C6;
+  --color-cream-300: #D4C0A7;
+
+  --color-saffron-500: #E26A2C;
+  --color-saffron-600: #D45719;
+  --color-saffron-700: #B3430D;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

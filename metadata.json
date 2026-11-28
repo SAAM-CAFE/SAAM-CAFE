@@ -1,0 +1,6 @@
+{
+  "name": "SAAM CAFE",
+  "description": "SAAM CAFE — A warm modern cafe and fast food destination in Dehradun, India serving kulhad masala chai, wood-fired pizza, gourmet burgers, dum biryani, and Indian classics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
